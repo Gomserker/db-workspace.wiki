@@ -121,7 +121,7 @@ select snack_name, snack_price, snack_weight
 from snack
 where snack_weight = (select min(snack_weight) from snack);  
 ```
-#### 2.1.4 결과를 정렬해야 할때 - order by  
+### 2.2 결과를 정렬해야 할때 - order by  
 select를 사용해 result set을 출력할때, 기준을 정해 정렬하고 싶을때는 order by 문을 사용한다.  
 ```sql
 select 필드명
